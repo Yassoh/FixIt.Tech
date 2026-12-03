@@ -1,0 +1,2269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products & Pricing | Fix It.tech</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: Montserrat, Arial, sans-serif;
+    }
+    .hero-text {
+      color: #FFFFFF;
+    }
+    .section-heading {
+      font-size: x-large;
+      font-weight: bold;
+    }
+    .profile-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .profile-table td {
+      width: 50%;
+      vertical-align: middle;
+      padding: 20px;
+    }
+    .auto-style3 {
+      font-family: Montserrat;
+    }
+    .auto-style5 {
+      text-align: center;
+    }
+    .auto-style6 {
+      color: #000000;
+    }
+
+    /* Prevent main content images from overflowing */
+    main img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Dark Multi-Column Footer */
+    .site-footer {
+      background-color: #111317;
+      color: #FFFFFF;
+      padding: 45px 40px 25px;
+      margin-top: 0px;
+      font-family: Montserrat, Arial, sans-serif;
+    }
+    .footer-columns {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+    .footer-columns td {
+      vertical-align: top;
+      padding-right: 20px;
+    }
+    .footer-title {
+      font-weight: bold;
+      font-size: 15px;
+      margin-bottom: 14px;
+      color: #FFFFFF;
+    }
+    .footer-links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+    .footer-links a {
+      color: #D1D5DB;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .footer-links a:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+    .newsletter-text {
+      color: #D1D5DB;
+      font-size: 14px;
+      margin: 0 0 12px 0;
+    }
+    .newsletter-form {
+      display: flex;
+      gap: 8px;
+    }
+    .newsletter-input {
+      flex: 1;
+      min-width: 0;
+      padding: 10px 12px;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .newsletter-btn {
+      background-color: #3B82F6;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 18px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .newsletter-btn:hover {
+      background-color: #2563EB;
+    }
+    .footer-divider {
+      border: 0;
+      border-top: 1px solid #2A2E37;
+      margin: 30px 0 20px;
+    }
+    .footer-bottom {
+      font-size: 13px;
+      color: #D1D5DB;
+    }
+    .footer-bottom a {
+      color: #D1D5DB;
+      text-decoration: none;
+      margin-left: 14px;
+    }
+    .footer-bottom a:hover {
+      color: #FFFFFF;
+    }
+
+
+    /* Products page - added styles. Header and footer styles above are unchanged. */
+    main {
+      background: #f5f7fb;
+      padding: 38px 4.2% 50px;
+    }
+
+    .products-shell {
+      width: 100%;
+      max-width: 1380px;
+      margin: 0 auto;
+    }
+
+    .products-hero {
+      position: relative;
+      overflow: hidden;
+      padding: 42px 24px;
+      margin: 0 0 34px;
+      text-align: center;
+      color: #ffffff;
+      background: linear-gradient(125deg, #101827 0%, #1d3557 58%, #2563a6 100%);
+      border-radius: 22px;
+      box-shadow: 0 12px 30px rgba(20, 39, 68, 0.14);
+    }
+
+    .products-hero:before,
+    .products-hero:after {
+      content: "";
+      position: absolute;
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .products-hero:before {
+      width: 260px;
+      height: 260px;
+      top: -155px;
+      right: -55px;
+    }
+
+    .products-hero:after {
+      width: 190px;
+      height: 190px;
+      bottom: -135px;
+      left: -35px;
+    }
+
+    .products-eyebrow {
+      margin: 0 0 10px;
+      color: #bfdbfe;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+    }
+
+    .products-hero h1 {
+      margin: 0 0 11px;
+      color: #ffffff;
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.15;
+      letter-spacing: -0.8px;
+    }
+
+    .products-hero p:last-child {
+      max-width: 650px;
+      margin: 0 auto;
+      color: #e5edf8;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .products-section {
+      margin: 34px 0 0;
+    }
+
+    .products-section-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin: 0 0 17px;
+      padding: 0 2px 12px;
+      border-bottom: 1px solid #dce3ed;
+    }
+
+    .products-section-heading h2 {
+      margin: 0;
+      color: #182230;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+    }
+
+    .products-count {
+      flex: 0 0 auto;
+      color: #687588;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 19px;
+    }
+
+    .product-card {
+      display: flex;
+      min-width: 0;
+      min-height: 352px;
+      flex-direction: column;
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.055);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      border-color: #c7d7eb;
+      box-shadow: 0 12px 25px rgba(15, 23, 42, 0.11);
+    }
+
+    .product-image-frame {
+      display: flex;
+      height: 184px;
+      flex: 0 0 184px;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      background: #f8fafc;
+      border-bottom: 1px solid #edf1f6;
+    }
+
+    .product-image {
+      display: block;
+      width: 100%;
+      height: 100%;
+      max-width: 100%;
+      object-fit: contain;
+    }
+
+    .product-card-body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      padding: 15px 16px 16px;
+    }
+
+    .product-type {
+      display: inline-flex;
+      align-self: flex-start;
+      align-items: center;
+      min-height: 23px;
+      margin: 0 0 9px;
+      padding: 4px 9px;
+      color: #24518a;
+      background: #edf4fc;
+      border-radius: 20px;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.45px;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+
+    .product-name {
+      display: -webkit-box;
+      min-height: 43px;
+      margin: 0 0 7px;
+      overflow: hidden;
+      color: #172233;
+      font-size: 14px;
+      font-weight: 800;
+      line-height: 1.5;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+    }
+
+    .product-spec {
+      min-height: 18px;
+      margin: 0;
+      color: #748094;
+      font-size: 12px;
+      line-height: 1.45;
+    }
+
+    .product-price-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 13px;
+      border-top: 1px solid #edf0f4;
+    }
+
+    .product-price-caption {
+      color: #8792a3;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+    }
+
+    .product-price {
+      color: #111c2e;
+      font-size: 18px;
+      font-weight: 900;
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+
+    .product-price.check-price {
+      color: #24518a;
+      font-size: 13px;
+    }
+
+    .xcite-note {
+      margin: 30px 0 0;
+      padding: 15px 18px;
+      color: #697588;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      font-size: 12px;
+      line-height: 1.65;
+      text-align: center;
+    }
+
+    @media (max-width: 1050px) {
+      .products-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 760px) {
+      main {
+        padding: 25px 18px 38px;
+      }
+
+      .products-hero {
+        padding: 34px 18px;
+        border-radius: 17px;
+      }
+
+      .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+      }
+
+      .product-card {
+        min-height: 332px;
+      }
+
+      .product-image-frame {
+        height: 160px;
+        flex-basis: 160px;
+      }
+
+      .products-section-heading h2 {
+        font-size: 19px;
+      }
+    }
+
+    @media (max-width: 470px) {
+      main {
+        padding-right: 12px;
+        padding-left: 12px;
+      }
+
+      .products-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .product-card {
+        min-height: 320px;
+      }
+
+      .product-image-frame {
+        height: 175px;
+        flex-basis: 175px;
+      }
+
+      .products-count {
+        font-size: 10px;
+      }
+    }
+  
+
+/* Consistent Fix It.tech page theme - applies to main content only */
+main {
+  background: #f5f7fb;
+  padding: 38px 4.2% 50px;
+}
+
+.site-page-shell {
+  width: 100%;
+  max-width: 1380px;
+  margin: 0 auto;
+}
+
+.site-page-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 46px 26px;
+  margin: 0 0 36px;
+  text-align: center;
+  color: #ffffff;
+  background: linear-gradient(125deg, #101827 0%, #1d3557 58%, #2563a6 100%);
+  border-radius: 22px;
+  box-shadow: 0 12px 30px rgba(20, 39, 68, 0.14);
+}
+
+.site-page-hero::before,
+.site-page-hero::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.site-page-hero::before {
+  width: 260px;
+  height: 260px;
+  top: -155px;
+  right: -55px;
+}
+
+.site-page-hero::after {
+  width: 190px;
+  height: 190px;
+  bottom: -135px;
+  left: -35px;
+}
+
+.site-eyebrow {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 10px;
+  color: #bfdbfe;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+}
+
+.site-page-hero h1 {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.15;
+  letter-spacing: -0.8px;
+}
+
+.site-page-hero p:last-child {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: 0 auto;
+  color: #e5edf8;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.site-section {
+  margin: 38px 0 0;
+}
+
+.site-section-heading {
+  margin: 0 0 20px;
+  text-align: center;
+}
+
+.site-section-heading h2 {
+  margin: 0 0 8px;
+  color: #182230;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+}
+
+.site-section-heading p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #687588;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.site-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.site-card {
+  min-width: 0;
+  overflow: hidden;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.055);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.site-card:hover {
+  transform: translateY(-4px);
+  border-color: #c7d7eb;
+  box-shadow: 0 12px 25px rgba(15, 23, 42, 0.10);
+}
+
+.site-card h3 {
+  margin: 0 0 10px;
+  color: #172233;
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+.site-card p {
+  margin: 0;
+  color: #657286;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.site-card-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 190px;
+  margin: -22px -22px 19px;
+  padding: 12px;
+  background: #f8fafc;
+  border-bottom: 1px solid #edf1f6;
+}
+
+.site-card-media img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.site-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 28px 0;
+}
+
+.site-stat {
+  padding: 24px 18px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #dfe7f1;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.045);
+}
+
+.site-stat strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #2563a6;
+  font-size: 32px;
+  line-height: 1.1;
+}
+
+.site-stat span {
+  color: #27364a;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.site-image-panel {
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.055);
+}
+
+.site-image-panel img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.site-image-panel h3 {
+  margin: 14px 0 7px;
+  color: #172233;
+  font-size: 18px;
+}
+
+.site-image-panel p {
+  margin: 0;
+  color: #657286;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.site-image-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.site-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.site-gallery-card {
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.055);
+}
+
+.site-gallery-card img {
+  display: block;
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  background: #e8eef6;
+}
+
+.site-gallery-card h3 {
+  margin: 0;
+  padding: 16px 18px;
+  color: #172233;
+  font-size: 17px;
+}
+
+.site-offer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.site-offer-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 22px 18px;
+  color: #ffffff;
+  background: linear-gradient(145deg, #102943, #071321);
+  border: 1px solid #168bc5;
+  border-radius: 16px;
+  box-shadow: 0 7px 20px rgba(0, 120, 200, 0.13);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.site-offer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 120, 200, 0.23);
+}
+
+.site-offer-number {
+  color: #70d8ff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.site-offer-card h3 {
+  min-height: 48px;
+  margin: 14px 0 6px;
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+.site-offer-discount {
+  margin: 10px 0;
+  color: #00BFFF;
+  font-size: 39px;
+  font-weight: 900;
+}
+
+.site-offer-discount span {
+  color: #ffffff;
+  font-size: 17px;
+}
+
+.site-offer-card p {
+  margin: 0 0 12px;
+  color: #dce8f4;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.site-offer-card ul {
+  flex: 1;
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.site-offer-card li {
+  margin: 10px 0;
+  color: #e5edf8;
+  font-size: 13px;
+}
+
+.site-offer-card li::before {
+  content: "✓";
+  margin-right: 8px;
+  color: #00BFFF;
+  font-weight: 900;
+}
+
+.site-button {
+  display: block;
+  padding: 12px 14px;
+  color: #ffffff;
+  background: #087fbd;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.site-button:hover {
+  color: #061525;
+  background: #00BFFF;
+}
+
+.site-faq-list {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.site-faq-item {
+  margin: 0 0 13px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #dfe7f1;
+  border-radius: 13px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.045);
+}
+
+.site-faq-item summary {
+  padding: 18px 21px;
+  color: #ffffff;
+  background: #102943;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.5;
+  list-style-position: inside;
+}
+
+.site-faq-item summary::marker {
+  color: #00BFFF;
+}
+
+.site-faq-answer {
+  padding: 17px 22px 20px;
+  color: #5d6878;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.site-faq-answer p {
+  margin: 0;
+}
+
+.site-repair-section {
+  margin: 36px 0 0;
+}
+
+.site-repair-heading {
+  margin: 0 0 18px;
+  padding: 23px 25px;
+  color: #ffffff;
+  background: linear-gradient(125deg, #101827, #1d3557 65%, #2563a6);
+  border-radius: 16px;
+}
+
+.site-repair-heading .site-eyebrow {
+  margin-bottom: 7px;
+}
+
+.site-repair-heading h2 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-size: 25px;
+}
+
+.site-repair-heading p {
+  max-width: 820px;
+  margin: 0;
+  color: #e5edf8;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.site-repair-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.site-repair-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+.site-repair-card img {
+  display: block;
+  width: 100%;
+  height: 130px;
+  padding: 12px;
+  object-fit: contain;
+  background: #f8fafc;
+  border-bottom: 1px solid #edf1f6;
+}
+
+.site-repair-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 16px;
+}
+
+.site-repair-card h3 {
+  margin: 0 0 8px;
+  color: #172233;
+  font-size: 16px;
+}
+
+.site-repair-card p {
+  margin: 0 0 13px;
+  color: #657286;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.site-repair-price {
+  margin-top: auto;
+  padding-top: 12px;
+  color: #1d4f87;
+  border-top: 1px solid #edf0f4;
+  font-size: 17px;
+  font-weight: 900;
+}
+
+.site-repair-card button {
+  margin-top: 13px;
+  padding: 11px 14px;
+  color: #ffffff;
+  background: #2563a6;
+  border: 0;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.site-repair-card button:hover {
+  background: #087fbd;
+}
+
+.site-note {
+  margin: 28px 0 0;
+  padding: 16px 19px;
+  color: #59677a;
+  background: #ffffff;
+  border: 1px solid #dfe7f1;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.65;
+  text-align: center;
+}
+
+.site-review-panel {
+  margin-top: 38px;
+  padding: 24px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+.site-review-panel h2 {
+  margin: 0 0 10px;
+  color: #182230;
+  font-size: 27px;
+}
+
+.site-review-panel p {
+  max-width: 850px;
+  margin: 0 auto 20px;
+  color: #657286;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.site-review-panel img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+@media (max-width: 1050px) {
+  .site-offer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .site-repair-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  main {
+    padding: 25px 18px 38px;
+  }
+  .site-page-hero {
+    padding: 34px 18px;
+    border-radius: 17px;
+  }
+  .site-card-grid,
+  .site-stat-grid,
+  .site-image-grid,
+  .site-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+  }
+  .site-card {
+    padding: 17px;
+  }
+  .site-card-media {
+    height: 155px;
+    margin: -17px -17px 15px;
+  }
+  .site-gallery-card img {
+    height: 210px;
+  }
+}
+
+@media (max-width: 540px) {
+  main {
+    padding: 20px 12px 32px;
+  }
+  .site-card-grid,
+  .site-stat-grid,
+  .site-image-grid,
+  .site-gallery-grid,
+  .site-offer-grid,
+  .site-repair-grid {
+    grid-template-columns: 1fr;
+  }
+  .site-page-hero {
+    padding: 31px 16px;
+  }
+  .site-section-heading h2,
+  .site-review-panel h2 {
+    font-size: 23px;
+  }
+  .site-gallery-card img {
+    height: 220px;
+  }
+}
+
+
+
+/* Refined Fix It.tech navigation — visual refresh only; destinations unchanged. */
+.site-header {
+  position: relative;
+  z-index: 20;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(110deg, #071525 0%, #0b2038 58%, #102e4b 100%);
+  border-bottom: 1px solid rgba(0, 191, 255, 0.55);
+  box-shadow: 0 7px 22px rgba(7, 21, 37, 0.18);
+}
+
+.site-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  width: 100%;
+  max-width: 1540px;
+  min-height: 94px;
+  margin: 0 auto;
+  padding: 9px clamp(18px, 4.2vw, 64px);
+}
+
+.site-brand {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  text-decoration: none;
+  border-radius: 14px;
+}
+
+.site-brand img {
+  display: block;
+  width: 76px;
+  height: 76px;
+  max-width: none;
+  object-fit: contain;
+  border-radius: 13px;
+}
+
+.site-nav {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 13px;
+  color: #dbeafe;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-family: Montserrat, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.site-nav a:hover {
+  color: #67e8f9;
+  background: rgba(0, 191, 255, 0.11);
+  border-color: rgba(0, 191, 255, 0.25);
+}
+
+.site-nav a:focus-visible,
+.site-brand:focus-visible {
+  outline: 3px solid #67e8f9;
+  outline-offset: 3px;
+}
+
+.site-nav a[aria-current="page"] {
+  color: #061525;
+  background: #16b9ed;
+  border-color: #16b9ed;
+  box-shadow: 0 5px 15px rgba(0, 174, 239, 0.24);
+}
+
+.site-nav a[aria-current="page"]:hover {
+  color: #061525;
+  background: #67e8f9;
+}
+
+/* Remove the blank bands around the main/footer boundary. */
+main {
+  padding-top: 22px !important;
+  padding-bottom: 50px !important;
+}
+
+footer.site-footer {
+  margin-top: 0 !important;
+}
+
+@media (max-width: 1050px) {
+  .site-header-inner {
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 18px 14px;
+  }
+
+  .site-brand img {
+    width: 66px;
+    height: 66px;
+  }
+
+  .site-nav {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 560px) {
+  .site-header-inner {
+    gap: 10px;
+  }
+
+  .site-nav {
+    justify-content: center;
+    gap: 5px;
+  }
+
+  .site-nav a {
+    min-height: 38px;
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+}
+
+
+    /* Shopping cart actions */
+    .cart-toolbar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .cart-shortcut {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 22px;
+      color: #ffffff;
+      background: #087fc2;
+      border: 1px solid #36b8f3;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 6px 18px rgba(8, 127, 194, 0.22);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+    .cart-shortcut:hover {
+      background: #056aa5;
+      transform: translateY(-2px);
+    }
+    .cart-count-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 23px;
+      height: 23px;
+      padding: 0 7px;
+      color: #07314d;
+      background: #ffffff;
+      border-radius: 20px;
+      font-size: 12px;
+    }
+    .add-to-cart-button {
+      display: block;
+      width: 100%;
+      margin-top: 13px;
+      padding: 11px 14px;
+      color: #ffffff;
+      background: #087fc2;
+      border: 0;
+      border-radius: 9px;
+      font: inherit;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+    .add-to-cart-button:hover {
+      background: #056aa5;
+      transform: translateY(-1px);
+    }
+    .add-to-cart-button:focus-visible,
+    .cart-shortcut:focus-visible {
+      outline: 3px solid #7dd3fc;
+      outline-offset: 3px;
+    }
+    .add-to-cart-button.added {
+      background: #16794a;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-brand" href="Index.html" aria-label="Fix It.tech home">
+      <img src="Images/logo.png" alt="Fix It.tech logo" width="100" height="100">
+    </a>
+    <nav class="site-nav" aria-label="Main Navigation">
+      <a href="Index.html">Home</a>
+      <a href="About.html">About Us</a>
+      <a href="Service.html">Services</a>
+      <a href="Fixing.html">Repairs</a>
+      <a href="Offer.html">Offers</a>
+      <a href="Pricing.html" aria-current="page">Pricing</a>
+      <a href="Gallery.html">Gallery</a>
+      <a href="FAQ.html">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+  <!-- PRODUCTS PRICING PAGE -->
+
+  <main>
+    <div class="products-shell">
+      <section class="products-hero">
+        <p class="products-eyebrow">FIXIT · TECHNOLOGY &amp; ELECTRONICS</p>
+        <h1>Our Products &amp; Pricing</h1>
+        <p>Explore our range of smartphones, computers, gaming equipment and everyday technology.</p>
+      
+        <div class="cart-toolbar">
+          <a class="cart-shortcut" href="Cart.html">
+            View Cart <span class="cart-count-pill" data-cart-count>0</span>
+          </a>
+        </div>
+</section>
+      <section class="products-section">
+        <div class="products-section-heading">
+          <h2>Smartphones</h2>
+          <span class="products-count">07 PRODUCTS</span>
+        </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/666779-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Apple iPhone 17 Pro Max 256GB – Cosmic Orange" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Smartphone</p>
+              <h3 class="product-name">Apple iPhone 17 Pro Max 256GB – Cosmic Orange</h3>
+              <p class="product-spec">6.9-inch display · 256GB storage</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 389.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/659220-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Apple iPhone 16 128GB – Black" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Smartphone</p>
+              <h3 class="product-name">Apple iPhone 16 128GB – Black</h3>
+              <p class="product-spec">6.1-inch display · 128GB storage</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 232.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/551221-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Samsung Galaxy S25 Ultra 256GB – Titanium Black" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Smartphone</p>
+              <h3 class="product-name">Samsung Galaxy S25 Ultra 256GB – Titanium Black</h3>
+              <p class="product-spec">6.9-inch display · 256GB storage</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 233.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/551861-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Samsung Galaxy A56 5G 256GB – Graphite" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Smartphone</p>
+              <h3 class="product-name">Samsung Galaxy A56 5G 256GB – Graphite</h3>
+              <p class="product-spec">6.7-inch display · 256GB storage</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 150.000</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/555006-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Samsung Galaxy A17 5G 128GB – Black" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Smartphone</p>
+              <h3 class="product-name">Samsung Galaxy A17 5G 128GB – Black</h3>
+              <p class="product-spec">6.7-inch display · 128GB storage</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 55.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/550310-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Samsung Galaxy A16 128GB – Black" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Smartphone</p>
+              <h3 class="product-name">Samsung Galaxy A16 128GB – Black</h3>
+              <p class="product-spec">6.7-inch display · 128GB storage</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 33.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/555009-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Samsung Galaxy A17 5G 256GB – Black" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Smartphone</p>
+              <h3 class="product-name">Samsung Galaxy A17 5G 256GB – Black</h3>
+              <p class="product-spec">6.7-inch display · 256GB storage</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 79.900</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="products-section">
+        <div class="products-section-heading">
+          <h2>Laptops</h2>
+          <span class="products-count">07 PRODUCTS</span>
+        </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/672344-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Apple MacBook Air 13-inch M5 – Midnight" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Laptop</p>
+              <h3 class="product-name">Apple MacBook Air 13-inch M5 – Midnight</h3>
+              <p class="product-spec">M5 chip · 16GB RAM · 512GB SSD</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 469.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/660938-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Apple MacBook Air M2 13.6-inch – Midnight" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Laptop</p>
+              <h3 class="product-name">Apple MacBook Air M2 13.6-inch – Midnight</h3>
+              <p class="product-spec">M2 chip · 16GB RAM · 256GB SSD</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 339.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/667287-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Lenovo IdeaPad Slim 3 – AMD Ryzen 5" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Laptop</p>
+              <h3 class="product-name">Lenovo IdeaPad Slim 3 – AMD Ryzen 5</h3>
+              <p class="product-spec">15.6-inch display · 8GB RAM · 512GB SSD</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 169.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/668759-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Lenovo IdeaPad Slim 3 – Intel Core i5" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Laptop</p>
+              <h3 class="product-name">Lenovo IdeaPad Slim 3 – Intel Core i5</h3>
+              <p class="product-spec">14-inch display · 16GB RAM · 512GB SSD</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 254.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/550602-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="HP Pavilion 16 – AMD Ryzen 7" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Laptop</p>
+              <h3 class="product-name">HP Pavilion 16 – AMD Ryzen 7</h3>
+              <p class="product-spec">16-inch display · 16GB RAM · 1TB SSD</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 289.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/662686-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="ASUS ROG Flow Z13 Gaming Laptop" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Gaming laptop</p>
+              <h3 class="product-name">ASUS ROG Flow Z13 Gaming Laptop</h3>
+              <p class="product-spec">13.4-inch display · 32GB RAM · 1TB SSD</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 659.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/649190-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Microsoft Surface Pro 9 – Intel Core i5" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">2-in-1 laptop</p>
+              <h3 class="product-name">Microsoft Surface Pro 9 – Intel Core i5</h3>
+              <p class="product-spec">13-inch touchscreen · 8GB RAM · 256GB SSD</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 399.900</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="products-section">
+        <div class="products-section-heading">
+          <h2>Tablets &amp; Accessories</h2>
+          <span class="products-count">03 PRODUCTS</span>
+        </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/662785-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Apple iPad 11th Generation – 128GB Blue" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Tablet</p>
+              <h3 class="product-name">Apple iPad 11th Generation – 128GB Blue</h3>
+              <p class="product-spec">A16 chip · 11-inch display · Wi-Fi</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 135.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/663019-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Lenovo Tab 4 – 128GB Grey" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Tablet</p>
+              <h3 class="product-name">Lenovo Tab 4 – 128GB Grey</h3>
+              <p class="product-spec">10.1-inch display · 4G LTE</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 56.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/657314-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Apple Pencil Pro – White" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Tablet accessory</p>
+              <h3 class="product-name">Apple Pencil Pro – White</h3>
+              <p class="product-spec">Wireless stylus · Magnetic attachment</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 39.900</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="products-section">
+        <div class="products-section-heading">
+          <h2>Smartwatches</h2>
+          <span class="products-count">02 PRODUCTS</span>
+        </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/654312-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Apple Watch Series 9 GPS 45mm – Midnight" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Smartwatch</p>
+              <h3 class="product-name">Apple Watch Series 9 GPS 45mm – Midnight</h3>
+              <p class="product-spec">Aluminium case · Midnight Sport Loop</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 149.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/653528-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Huawei Watch GT4 46mm – Black" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Smartwatch</p>
+              <h3 class="product-name">Huawei Watch GT4 46mm – Black</h3>
+              <p class="product-spec">AMOLED display · Fitness and health tracking</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 62.000</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="products-section">
+        <div class="products-section-heading">
+          <h2>Audio &amp; Computer Accessories</h2>
+          <span class="products-count">07 PRODUCTS</span>
+        </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/666713-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Apple AirPods Pro 3 – White" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Wireless earbuds</p>
+              <h3 class="product-name">Apple AirPods Pro 3 – White</h3>
+              <p class="product-spec">Active noise cancellation · USB-C case</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 64.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/550571-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="JBL Tune Buds 2 – Black" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Wireless earbuds</p>
+              <h3 class="product-name">JBL Tune Buds 2 – Black</h3>
+              <p class="product-spec">Noise cancellation · Bluetooth</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 29.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/644687-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="JBL Flip 6 – Black" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Portable speaker</p>
+              <h3 class="product-name">JBL Flip 6 – Black</h3>
+              <p class="product-spec">Wireless Bluetooth · Waterproof design</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 59.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/544865-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Logitech MX Combo – Keyboard &amp; Mouse" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Keyboard and mouse</p>
+              <h3 class="product-name">Logitech MX Combo – Keyboard &amp; Mouse</h3>
+              <p class="product-spec">Wireless desktop combo · Graphite</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 67.700</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/526915-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Logitech G Pro X – Gaming Headset" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Gaming headset</p>
+              <h3 class="product-name">Logitech G Pro X – Gaming Headset</h3>
+              <p class="product-spec">Wired headset · Surround sound</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 42.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/535319-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Logitech G335 – Wired Gaming Headset" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Gaming headset</p>
+              <h3 class="product-name">Logitech G335 – Wired Gaming Headset</h3>
+              <p class="product-spec">Lightweight design · 3.5mm connection</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 24.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/536117-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Logitech G435 Lightspeed – Wireless Headset" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Gaming headset</p>
+              <h3 class="product-name">Logitech G435 Lightspeed – Wireless Headset</h3>
+              <p class="product-spec">Wireless · Bluetooth connectivity</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 26.500</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="products-section">
+        <div class="products-section-heading">
+          <h2>Gaming</h2>
+          <span class="products-count">07 PRODUCTS</span>
+        </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/556034-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Sony PlayStation 5 Slim – Digital Edition" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Gaming console</p>
+              <h3 class="product-name">Sony PlayStation 5 Slim – Digital Edition</h3>
+              <p class="product-spec">Digital edition · 4K gaming</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 182.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/556033-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Sony PlayStation 5 Slim – Disc Edition" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Gaming console</p>
+              <h3 class="product-name">Sony PlayStation 5 Slim – Disc Edition</h3>
+              <p class="product-spec">Disc edition · 4K gaming</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 199.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/640060-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Nintendo Switch OLED – White" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Gaming console</p>
+              <h3 class="product-name">Nintendo Switch OLED – White</h3>
+              <p class="product-spec">7-inch OLED screen · 64GB storage</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 99.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/551396-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Microsoft Xbox Series X 1TB – Digital White" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Gaming console</p>
+              <h3 class="product-name">Microsoft Xbox Series X 1TB – Digital White</h3>
+              <p class="product-spec">1TB SSD · 4K gaming</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 199.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/669413-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Microsoft Xbox Series X 1TB – Carbon Black" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Gaming console</p>
+              <h3 class="product-name">Microsoft Xbox Series X 1TB – Carbon Black</h3>
+              <p class="product-spec">1TB SSD · 4K gaming</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 229.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/557406-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Sony PlayStation 5 DualSense – Midnight Black" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Gaming controller</p>
+              <h3 class="product-name">Sony PlayStation 5 DualSense – Midnight Black</h3>
+              <p class="product-spec">Wireless controller · Haptic feedback</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 28.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/557405-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Sony PlayStation 5 DualSense – White" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Gaming controller</p>
+              <h3 class="product-name">Sony PlayStation 5 DualSense – White</h3>
+              <p class="product-spec">Wireless controller · Built-in microphone</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 28.900</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="products-section">
+        <div class="products-section-heading">
+          <h2>Cameras</h2>
+          <span class="products-count">02 PRODUCTS</span>
+        </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/541989-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Canon EOS R50 Mirrorless Camera + 18–45mm Lens" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Mirrorless camera</p>
+              <h3 class="product-name">Canon EOS R50 Mirrorless Camera + 18–45mm Lens</h3>
+              <p class="product-spec">24.2MP sensor · UHD 4K video</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 204.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/541990-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Canon EOS R50 Content Creator Kit" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Camera kit</p>
+              <h3 class="product-name">Canon EOS R50 Content Creator Kit</h3>
+              <p class="product-spec">Mirrorless camera · 18–45mm lens</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 229.900</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="products-section">
+        <div class="products-section-heading">
+          <h2>Monitors</h2>
+          <span class="products-count">03 PRODUCTS</span>
+        </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/554184-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Samsung Odyssey G3 G30D – 32-inch" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Gaming monitor</p>
+              <h3 class="product-name">Samsung Odyssey G3 G30D – 32-inch</h3>
+              <p class="product-spec">Full HD · 180Hz refresh rate</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 59.800</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/554183-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Samsung Odyssey G5 G55C – 32-inch" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Gaming monitor</p>
+              <h3 class="product-name">Samsung Odyssey G5 G55C – 32-inch</h3>
+              <p class="product-spec">QHD · Curved display · 165Hz</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 62.800</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/554182-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Samsung Odyssey G5 G50D – 27-inch" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Gaming monitor</p>
+              <h3 class="product-name">Samsung Odyssey G5 G50D – 27-inch</h3>
+              <p class="product-spec">QHD · Fast IPS · 180Hz</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 54.800</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="products-section">
+        <div class="products-section-heading">
+          <h2>TV &amp; Home Entertainment</h2>
+          <span class="products-count">03 PRODUCTS</span>
+        </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/653294-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Samsung 55-inch UHD QLED Smart TV" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Smart television</p>
+              <h3 class="product-name">Samsung 55-inch UHD QLED Smart TV</h3>
+              <p class="product-spec">55-inch QLED · Tizen Smart TV</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span><strong> KD 
+				  60.000 </strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/664126-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Xiaomi TV Box S 3rd Gen – 4K" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Streaming media player</p>
+              <h3 class="product-name">Xiaomi TV Box S 3rd Gen – 4K</h3>
+              <p class="product-spec">Google TV · 4K resolution</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 22.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/649495-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Epson CO-W01 3LCD Projector" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Projector</p>
+              <h3 class="product-name">Epson CO-W01 3LCD Projector</h3>
+              <p class="product-spec">WXGA resolution · 3,000 lumens</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 120.000</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="products-section">
+        <div class="products-section-heading">
+          <h2>Networking</h2>
+          <span class="products-count">02 PRODUCTS</span>
+        </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/655368-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="TP-Link Archer BE800 – Wi-Fi 7 Router" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Wi-Fi router</p>
+              <h3 class="product-name">TP-Link Archer BE800 – Wi-Fi 7 Router</h3>
+              <p class="product-spec">Tri-band Wi-Fi 7 · 19Gbps</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 174.800</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/657848-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="TP-Link Archer NX200 – 5G Router" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">5G router</p>
+              <h3 class="product-name">TP-Link Archer NX200 – 5G Router</h3>
+              <p class="product-spec">Dual-band Wi-Fi 6 · SIM connectivity</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 4.000</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="products-section">
+        <div class="products-section-heading">
+          <h2>Office, Storage &amp; Power</h2>
+          <span class="products-count">07 PRODUCTS</span>
+        </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/546229-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="HP DeskJet Ink Advantage 2876 – White" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Wireless printer</p>
+              <h3 class="product-name">HP DeskJet Ink Advantage 2876 – White</h3>
+              <p class="product-spec">All-in-one inkjet printer</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 12.800</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/663502-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Anker 25,000mAh 165W Power Bank" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Power bank</p>
+              <h3 class="product-name">Anker 25,000mAh 165W Power Bank</h3>
+              <p class="product-spec">USB-C charging · Built-in retractable cable</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 29.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/670100-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Anker 10,000mAh 45W Power Bank" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Power bank</p>
+              <h3 class="product-name">Anker 10,000mAh 45W Power Bank</h3>
+              <p class="product-spec">USB-C cable · Fast charging</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 19.900</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/555600-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Belkin 45W USB-C Charger with 1m Cable" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">USB-C charger</p>
+              <h3 class="product-name">Belkin 45W USB-C Charger with 1m Cable</h3>
+              <p class="product-spec">45W fast charging · Cable included</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 5.500</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/555596-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Belkin 20W USB-C Charger with 1m Cable" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">USB-C charger</p>
+              <h3 class="product-name">Belkin 20W USB-C Charger with 1m Cable</h3>
+              <p class="product-spec">20W fast charging · Cable included</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 4.000</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/133904-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="WD My Passport 1TB Portable Hard Drive" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">External storage</p>
+              <h3 class="product-name">WD My Passport 1TB Portable Hard Drive</h3>
+              <p class="product-spec">1TB portable USB hard drive</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 4.000</strong>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-frame">
+              <img class="product-image" src="https://cdn.media.amplience.net/i/xcite/119010-01?fmt=auto&amp;img404=default&amp;qlt=75&amp;w=1200" alt="Logitech HD Pro Webcam C920" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <p class="product-type">Webcam</p>
+              <h3 class="product-name">Logitech HD Pro Webcam C920</h3>
+              <p class="product-spec">Full HD video · 1080p at 30fps</p>
+              <div class="product-price-row">
+                <span class="product-price-caption">Price</span>
+                <strong class="product-price">KD 4.000</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+
+    <table class="footer-columns" style="width: 86%">
+      <tr>
+        <td style="width: 18%;">
+          <div class="footer-title">Explore</div>
+          <ul class="footer-links">
+            <li><a href="Index.html">Home</a></li>
+            <li><a href="About.html">About Us</a></li>
+            <li><a href="Gallery.html">Gallery</a></li>
+          </ul>
+        </td>
+
+        <td style="width: 18%;">
+          <div class="footer-title">Services</div>
+          <ul class="footer-links">
+            <li><a href="Service.html">Services</a></li>
+            <li><a href="Fixing.html">Repairs</a></li>
+            <li><a href="Offer.html">Offers</a></li>
+          </ul>
+        </td>
+
+        <td style="width: 18%;">
+          <div class="footer-title">Info</div>
+          <ul class="footer-links">
+            <li><a href="Pricing.html">Pricing</a></li>
+            <li><a href="FAQ.html">FAQ</a></li>
+          </ul>
+        </td>
+
+        <td style="width: 46%; padding-right: 0;">
+          <div class="footer-title">Stay in the loop</div>
+          <p class="newsletter-text">Learn about new offers and repair tips every month!</p>
+          <form class="newsletter-form" action="#" method="post">
+            <input type="email" class="newsletter-input" placeholder="Enter your email" required style="width: 494px">
+            <button type="submit" class="newsletter-btn">Subscribe</button>
+          </form>
+        </td>
+      </tr>
+    </table>
+
+    <!-- ADJUSTABLE BOTTOM BAR -->
+    <table class="footer-bottom" height="60" cellpadding="10" cellspacing="10" style="width: 94%">
+      <tr>
+        <td width="50%">
+          &copy; 2026 Fixit All rights reserved.
+        </td>
+
+        <td width="50%" align="right">
+          <a href="https://www.instagram.com/MrBeast">Instagram</a>
+          <a href="https://www.facebook.com/MrBeast">Facebook</a>
+          <a href="https://www.youtube.com/MrBeast">YouTube</a>
+          <a href="https://www.x.com/MrBeast">X</a>
+        </td>
+      </tr>
+    </table>
+  </footer>
+
+
+  <script>
+(function () {
+  "use strict";
+
+  var CART_KEY = "fixitTechCartV1";
+  var cart = loadCart();
+
+  function cleanCart(value) {
+    if (!Array.isArray(value)) return [];
+    return value.map(function (item) {
+      if (!item || typeof item.name !== "string") return null;
+      var price = Number(item.price);
+      var quantity = Math.floor(Number(item.quantity));
+      if (!item.name.trim() || !Number.isFinite(price) || price < 0 || quantity < 1) return null;
+      return {
+        id: String(item.id || item.name),
+        name: item.name,
+        price: price,
+        quantity: quantity,
+        image: typeof item.image === "string" ? item.image : "",
+        type: typeof item.type === "string" ? item.type : "Product"
+      };
+    }).filter(Boolean);
+  }
+
+  function readHashCart() {
+    try {
+      var params = new URLSearchParams(window.location.hash.replace(/^#/, ""));
+      if (!params.has("cart")) return null;
+      return cleanCart(JSON.parse(params.get("cart")));
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function loadCart() {
+    var hashCart = readHashCart();
+    if (hashCart !== null) return hashCart;
+    try {
+      return cleanCart(JSON.parse(window.localStorage.getItem(CART_KEY) || "[]"));
+    } catch (error) {
+      return [];
+    }
+  }
+
+  function cartHash() {
+    return "#cart=" + encodeURIComponent(JSON.stringify(cart));
+  }
+
+  function saveCart() {
+    try {
+      window.localStorage.setItem(CART_KEY, JSON.stringify(cart));
+    } catch (error) {
+      /* URL-based cart handoff below also works when file storage is unavailable. */
+    }
+
+    var hash = cartHash();
+    try {
+      window.history.replaceState(null, "", window.location.pathname + window.location.search + hash);
+    } catch (error) {
+      /* The View Cart link still carries the current cart when History API is unavailable. */
+    }
+
+    document.querySelectorAll(".cart-shortcut").forEach(function (link) {
+      link.href = "Cart.html" + hash;
+    });
+
+    var count = cart.reduce(function (total, item) {
+      return total + item.quantity;
+    }, 0);
+    document.querySelectorAll("[data-cart-count]").forEach(function (badge) {
+      badge.textContent = String(count);
+    });
+  }
+
+  function readPrice(element) {
+    if (!element) return NaN;
+    var match = element.textContent.replace(/,/g, "").match(/[0-9]+(?:\.[0-9]{1,3})?/);
+    return match ? Number(match[0]) : NaN;
+  }
+
+  var cards = document.querySelectorAll(".product-card");
+  cards.forEach(function (card, index) {
+    var nameElement = card.querySelector(".product-name");
+    var priceElement = card.querySelector(".product-price-row strong");
+    var priceRow = card.querySelector(".product-price-row");
+    var imageElement = card.querySelector(".product-image");
+    var typeElement = card.querySelector(".product-type");
+
+    if (!nameElement || !priceElement || !priceRow || card.querySelector(".add-to-cart-button")) return;
+
+    var name = nameElement.textContent.trim();
+    var price = readPrice(priceElement);
+    if (!name || !Number.isFinite(price)) return;
+
+    var product = {
+      id: "fixit-product-" + String(index + 1).padStart(2, "0"),
+      name: name,
+      price: price,
+      image: imageElement ? imageElement.getAttribute("src") : "",
+      type: typeElement ? typeElement.textContent.trim() : "Product"
+    };
+
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "add-to-cart-button";
+    button.textContent = "Add to Cart";
+    button.setAttribute("aria-label", "Add " + product.name + " to cart");
+
+    button.addEventListener("click", function () {
+      var existing = cart.find(function (item) { return item.id === product.id; });
+      if (existing) {
+        existing.quantity += 1;
+      } else {
+        cart.push({
+          id: product.id,
+          name: product.name,
+          price: product.price,
+          image: product.image,
+          type: product.type,
+          quantity: 1
+        });
+      }
+      saveCart();
+      button.textContent = "Added ✓";
+      button.classList.add("added");
+      window.setTimeout(function () {
+        button.textContent = "Add to Cart";
+        button.classList.remove("added");
+      }, 1000);
+    });
+
+    priceRow.insertAdjacentElement("afterend", button);
+  });
+
+  saveCart();
+})();
+</script>
+
+</body>
+</html>
